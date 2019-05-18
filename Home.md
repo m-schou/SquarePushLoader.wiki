@@ -1,0 +1,1 @@
+![alt text](http://madsschou.com//github/squareloader.png)
